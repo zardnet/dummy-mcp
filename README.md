@@ -230,7 +230,7 @@ pip install mcp pydantic
 venv를 사용하는 경우 `.mcp.json`의 command를 venv 경로로 지정:
 ```json
 {
-  "command": "C:\\Users\\sanglee\\cpdemo\\dummy-mcp\\venv\\Scripts\\python.exe",
-  "args": ["C:\\Users\\sanglee\\cpdemo\\dummy-mcp\\server.py"]
+  "command": "python.exe",
+  "args": ["server.py의 FULL PATH"]
 }
 ```
